@@ -8,7 +8,7 @@
 
 # # Task 1
 
-# ### a)
+# ### a)jupyter nbconvert --to python prac4.ipynb
 
 # In[2]:
 
